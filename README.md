@@ -11,13 +11,13 @@
 <h3>Desarrollador Backend · Java &amp; Spring Boot · Lima, Perú 🇵🇪</h3>
 
 <a href="https://github.com/manuel15963">
-<img alt="presentación" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=700&color=A78BFA&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Desarrollador%20Backend%20Java%20%E2%98%95%20Banca%20y%20Sector%20P%C3%BAblico;Spring%20Boot%20%E2%80%A2%20WebFlux%20%E2%80%A2%20Microservicios%20reactivos;Docker%20%E2%80%A2%20Kubernetes%20%E2%80%A2%20Terraform%20%E2%80%A2%20CI%2FCD;Kafka%20%E2%80%A2%20Keycloak%20%E2%80%A2%20OpenAPI%20%E2%80%A2%20SonarQube;GCP%20%E2%80%A2%20Azure%20%E2%80%A2%20DataDog%20%E2%80%A2%20Grafana;Gracias%20por%20pasar%20por%20aqu%C3%AD%2C%20ponte%20c%C3%B3modo%20%F0%9F%9A%80"/>
+<img alt="presentación" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=700&color=A78BFA&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Desarrollador%20Backend%20Java%20%E2%98%95;Spring%20Boot%20%E2%80%A2%20WebFlux%20%E2%80%A2%20Microservicios%20reactivos;Docker%20%E2%80%A2%20Kubernetes%20%E2%80%A2%20Terraform%20%E2%80%A2%20CI%2FCD;Kafka%20%E2%80%A2%20Keycloak%20%E2%80%A2%20OpenAPI%20%E2%80%A2%20SonarQube;GCP%20%E2%80%A2%20Azure%20%E2%80%A2%20DataDog%20%E2%80%A2%20Grafana;Gracias%20por%20pasar%20por%20aqu%C3%AD%2C%20ponte%20c%C3%B3modo%20%F0%9F%9A%80"/>
 </a>
 
 <br><br>
 
 <p><i>Me dedico a construir el motor que hay detrás de las aplicaciones: las APIs y los<br>
-servicios que sostienen operaciones bancarias y del Estado. Aquí encontrarás en qué<br>
+servicios. Aquí encontrarás en qué<br>
 trabajo, con qué herramientas lo hago y los proyectos que construyo por mi cuenta.</i></p>
 
 <br>
@@ -38,7 +38,7 @@ trabajo, con qué herramientas lo hago y los proyectos que construyo por mi cuen
 <h2 align="center">⚡ Perfil Profesional</h2>
 
 <p align="center">
-Desarrollador backend con experiencia en <b>banca</b> y <b>sector público</b>, construyendo servicios
+Desarrollador backend construyendo servicios
 que mueven operaciones críticas. Domino el ecosistema <b>Java</b> de la versión 8 a la 21 y el diseño
 de <b>microservicios reactivos</b> con Spring Boot y WebFlux, desde el contrato de la API hasta el
 contenedor corriendo en producción.
@@ -70,85 +70,6 @@ DataDog · Prometheus · Grafana · SonarQube
 </table>
 
 <br>
-
-<!-- ═══════════════════════════ EXPERIENCIA ═══════════════════════════ -->
-
-<h2 align="center">💼 Experiencia Profesional</h2>
-
-<table align="center" width="100%">
-<tr>
-<td width="26%" valign="top" align="center">
-<img src="https://img.shields.io/badge/2025%20%E2%80%94%20ACTUALIDAD-A855F7?style=for-the-badge&labelColor=0F172A"/><br>
-<b>Novatec Solutions</b><br>
-<sub>Cliente: BBVA Colombia</sub>
-</td>
-<td valign="top">
-<b>Desarrollador Backend Java · ASO / APX</b><br>
-Desarrollo y mantenimiento de componentes backend en Java 11 bajo los estándares corporativos de
-BBVA Colombia. Construcción de <b>librerías reutilizables</b> que estandarizan la conexión y el acceso
-a datos para todo el ecosistema APX, con conectividad a bases de datos mediante el framework TITAN.
-Análisis de flujos de <b>remesas</b> a partir de logs, trazas, respuestas de servicios y validaciones
-SQL, dando soporte a callbacks y estados transaccionales.
-</td>
-</tr>
-<tr>
-<td width="26%" valign="top" align="center">
-<img src="https://img.shields.io/badge/FEB%20%E2%80%94%20JUN%202025-9333EA?style=for-the-badge&labelColor=0F172A"/><br>
-<b>BBVA</b><br>
-<sub>APX / LRBA</sub>
-</td>
-<td valign="top">
-<b>Desarrollador Backend · Transaccional y Batch</b><br>
-Extensión de componentes en línea y batch sobre las plataformas APX y LRBA-Batch. Refactorización de
-DTOs y librerías comunes de procesos bancarios internos, en colaboración directa con arquitectos de
-solución. Optimicé la integración de APX con otros sistemas core del banco y aseguré la trazabilidad
-de cada cambio con pruebas automatizadas y control de versiones en GitLab.
-</td>
-</tr>
-<tr>
-<td width="26%" valign="top" align="center">
-<img src="https://img.shields.io/badge/2024-7C3AED?style=for-the-badge&labelColor=0F172A"/><br>
-<b>Delaware Latinoamérica S.A.C.</b><br>
-<sub>Cliente: Osinergmin</sub>
-</td>
-<td valign="top">
-<b>Desarrollador Backend · APIs para el Estado</b><br>
-Diseño y construcción de <b>APIs REST en Java con Spring Boot</b> para los sistemas de
-<b>Osinergmin</b>, el organismo que supervisa la inversión en energía y minería del Perú. Modelé los
-contratos de servicio con OpenAPI, integré los servicios con las bases de datos institucionales y
-apliqué los estándares de <b>seguridad, validación y trazabilidad</b> que exige el sector público,
-donde cada operación queda auditada. Trabajo bajo metodología ágil junto a equipos funcionales del
-Estado, traduciendo normativa y reglas de negocio regulatorias en servicios estables y documentados.
-</td>
-</tr>
-<tr>
-<td width="26%" valign="top" align="center">
-<img src="https://img.shields.io/badge/2023-6D28D9?style=for-the-badge&labelColor=0F172A"/><br>
-<b>SOA-Cañete</b><br>
-<sub>Cloud · DevOps · QA</sub>
-</td>
-<td valign="top">
-<b>DevOps y QA Automatizador</b><br>
-Microservicios reactivos en Java 8/17 con Spring Boot y WebFlux. Pipelines multietapa en Jenkins y
-GitLab CI con análisis estático en SonarQube y despliegue automático a DEV, QA y PROD. Clusters AKS
-aprovisionados con <b>Terraform</b>, mensajería asíncrona con <b>Kafka</b>, autenticación centralizada
-con Keycloak y tableros de monitoreo en DataDog, Prometheus y Grafana.
-</td>
-</tr>
-<tr>
-<td width="26%" valign="top" align="center">
-<img src="https://img.shields.io/badge/2022-1D4ED8?style=for-the-badge&labelColor=0F172A"/><br>
-<b>I.E.S.T. Valle Grande</b><br>
-<sub>Proyecto de innovación</sub>
-</td>
-<td valign="top">
-<b>Asistente DevOps y Desarrollador Full Stack</b><br>
-Entorno de desarrollo automatizado para un sistema de gestión de ventas. Contenerización con Docker,
-integración continua con GitHub Actions y módulos Java EE / Spring Boot sobre Oracle y SQL Server.
-El tiempo de configuración de entornos bajó un <b>60%</b>.
-</td>
-</tr>
-</table>
 
 <p align="center">
 🎓 <b>Técnico titulado en Análisis de Sistemas</b> · I.E.S.T. Privado Valle Grande · 2021 – 2023
